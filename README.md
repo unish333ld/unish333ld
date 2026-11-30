@@ -54,7 +54,7 @@
   </picture>
 </p>
 
-<p align="center">
+<p align="left">
   <a href="https://t.me/unish333ld"><img src="https://cdn.simpleicons.org/telegram/40BFE8" height="32" width="32" alt="Telegram" /></a>
   <img width="16" />
   <a href="mailto:unish333ld@gmail.com"><img src="https://cdn.simpleicons.org/gmail/40BFE8" height="32" width="32" alt="Email" /></a>
