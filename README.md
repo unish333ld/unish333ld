@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=32&amp;duration=1&amp;repeat=false&amp;color=40BFE8&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Hi+there!" alt="Hi there!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=32&amp;duration=1&amp;repeat=false&amp;color=40BFE8&amp;center=true&amp;vCenter=true&amp;width=180&amp;lines=Hi+there" alt="Hi there" /> 🐍
 </h1>
 
 <p align="center">
