@@ -1,13 +1,13 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=32&amp;duration=1&amp;repeat=false&amp;color=0077B6&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Hi+there!" alt="Hi there!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=32&amp;duration=1&amp;repeat=false&amp;color=40BFE8&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Hi+there!" alt="Hi there!" />
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=24&amp;duration=3000&amp;pause=1000&amp;color=0077B6&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Hello+everyone!%3BI%27m+full-stack+developer" alt="Hello everyone! I'm full-stack developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=24&amp;duration=3000&amp;pause=1000&amp;color=40BFE8&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Hello+everyone!%3BI%27m+full-stack+developer" alt="Hello everyone! I'm full-stack developer" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=unish333ld&amp;theme=bear&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;locale=ru" alt="Статистика GitHub" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=unish333ld&amp;theme=bear&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;locale=en&amp;title_color=40BFE8&amp;icon_color=40BFE8" alt="GitHub statistics" />
 </p>
 
 <p align="center">
