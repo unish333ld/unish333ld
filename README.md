@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=unish333ld&amp;theme=bear&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;locale=ru" alt="Статистика GitHub" />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/unish333ld/unish333ld/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/unish333ld/unish333ld/output/github-contribution-grid-snake.svg" />
