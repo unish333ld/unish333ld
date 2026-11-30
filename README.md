@@ -1,6 +1,4 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=32&amp;duration=1&amp;repeat=false&amp;color=40BFE8&amp;center=true&amp;vCenter=true&amp;width=180&amp;lines=Hi+there" alt="Hi there" /> 🐍
-</h1>
+<h1 align="center">🐍</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=24&amp;duration=3000&amp;pause=1000&amp;color=40BFE8&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Hello+everyone!%3BI%27m+full-stack+developer" alt="Hello everyone! I'm full-stack developer" />
@@ -54,7 +52,7 @@
   </picture>
 </p>
 
-<p align="left">
+<p align="center">
   <a href="https://t.me/unish333ld"><img src="https://cdn.simpleicons.org/telegram/40BFE8" height="32" width="32" alt="Telegram" /></a>
   <img width="16" />
   <a href="mailto:unish333ld@gmail.com"><img src="https://cdn.simpleicons.org/gmail/40BFE8" height="32" width="32" alt="Email" /></a>
