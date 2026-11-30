@@ -1,7 +1,7 @@
 <h1 align="center">🐍</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=24&amp;duration=3000&amp;pause=1000&amp;color=40BFE8&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Hello+everyone!%3BI%27m+full-stack+developer" alt="Hello everyone! I'm full-stack developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=24&amp;duration=3000&amp;pause=1000&amp;color=40BFE8&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Hi+there+%F0%9F%91%8B%3BI%27m+full-stack+developer" alt="Hi there 👋 I'm full-stack developer" />
 </p>
 
 <p align="center">
