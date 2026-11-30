@@ -1,3 +1,8 @@
+<h1 align="center">Igor Sinelnikov</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=24&amp;duration=3000&amp;pause=1000&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=hello+everyone!%3Bi%27m+full-stack+developer" alt="hello everyone! i'm full-stack developer" />
+</p>
 
 <p align="center">
   <picture>
