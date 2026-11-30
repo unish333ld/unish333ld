@@ -7,6 +7,19 @@
 </p>
 
 <p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,ts,react,vue,django,fastapi" height="40" alt="Python, JavaScript, TypeScript, React, Vue, Django, FastAPI" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,githubactions,nginx,postgres,mysql" height="40" alt="Git, GitHub Actions, Nginx, PostgreSQL, MySQL" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,pycharm" height="40" alt="Visual Studio Code, PyCharm" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zed/zed-original.svg" height="40" width="40" alt="Zed" />
+</p>
+
+<p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api?username=unish333ld&amp;theme=bear&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;locale=en&amp;title_color=40BFE8&amp;icon_color=40BFE8" alt="GitHub statistics" />
 </p>
 
