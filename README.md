@@ -7,16 +7,39 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,react,vue,django,fastapi" height="40" alt="Python, JavaScript, TypeScript, React, Vue, Django, FastAPI" />
+  <img src="https://skillicons.dev/icons?i=py" height="48" width="48" alt="Python" />
+  <img width="10" />
+  <img src="https://skillicons.dev/icons?i=js" height="48" width="48" alt="JavaScript" />
+  <img width="10" />
+  <img src="https://skillicons.dev/icons?i=ts" height="48" width="48" alt="TypeScript" />
+  <img width="10" />
+  <img src="https://skillicons.dev/icons?i=react" height="48" width="48" alt="React" />
+  <img width="10" />
+  <img src="https://skillicons.dev/icons?i=vue" height="48" width="48" alt="Vue" />
+  <img width="10" />
+  <img src="https://skillicons.dev/icons?i=django" height="48" width="48" alt="Django" />
+  <img width="10" />
+  <img src="https://skillicons.dev/icons?i=fastapi" height="48" width="48" alt="FastAPI" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,githubactions,nginx,postgres,mysql" height="40" alt="Git, GitHub Actions, Nginx, PostgreSQL, MySQL" />
+  <img src="https://skillicons.dev/icons?i=git" height="48" width="48" alt="Git" />
+  <img width="10" />
+  <img src="https://skillicons.dev/icons?i=githubactions" height="48" width="48" alt="GitHub Actions" />
+  <img width="10" />
+  <img src="https://skillicons.dev/icons?i=nginx" height="48" width="48" alt="Nginx" />
+  <img width="10" />
+  <img src="https://skillicons.dev/icons?i=postgres" height="48" width="48" alt="PostgreSQL" />
+  <img width="10" />
+  <img src="https://skillicons.dev/icons?i=mysql" height="48" width="48" alt="MySQL" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,pycharm" height="40" alt="Visual Studio Code, PyCharm" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zed/zed-original.svg" height="40" width="40" alt="Zed" />
+  <img src="https://skillicons.dev/icons?i=vscode" height="48" width="48" alt="Visual Studio Code" />
+  <img width="10" />
+  <img src="https://skillicons.dev/icons?i=pycharm" height="48" width="48" alt="PyCharm" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zed/zed-original.svg" height="48" width="48" alt="Zed" />
 </p>
 
 <p align="center">
